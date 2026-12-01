@@ -1,0 +1,77 @@
+/* ============================================================
+   FAQ page (faqs.html). Prefix: fq-
+   Signature pieces: search-first opening, topic chips with counts,
+   numbered questions that open in place. Text stays near-black.
+============================================================ */
+.fq-container{width:min(92vw,var(--container-max));margin-inline:auto;padding-inline:clamp(1rem,4vw,3rem);}
+.fq-page{color:var(--logo-text);}
+
+/* ================= 1. OPENING ================= */
+.fq-hero{padding:clamp(3.5rem,7vw,6rem) 0 clamp(2.5rem,5vw,3.5rem);background:linear-gradient(180deg,var(--section-bg),var(--header-bg));border-bottom:1px solid var(--header-border);text-align:center;}
+.fq-title{font-size:clamp(2rem,4.4vw,3.6rem);font-weight:500;letter-spacing:-.025em;line-height:1.12;max-width:24ch;margin-inline:auto;}
+.fq-search{position:relative;display:block;max-width:720px;margin:clamp(2rem,4vw,2.75rem) auto 0;}
+.fq-search input{width:100%;font:inherit;font-size:clamp(1.05rem,1.6vw,1.25rem);color:var(--logo-text);background:var(--card-bg);border:1.5px solid var(--card-border);border-radius:999px;padding:1.1rem 3.6rem 1.1rem 1.6rem;box-shadow:0 18px 40px rgba(15,23,42,.08);transition:border-color .2s ease,box-shadow .2s ease;}
+.fq-search input::placeholder{color:var(--logo-text);opacity:.55;}
+.fq-search input:focus{outline:none;border-color:var(--brand-blue);box-shadow:0 0 0 5px rgba(27,77,196,.12),0 18px 40px rgba(15,23,42,.08);}
+.fq-search kbd{position:absolute;right:1.2rem;top:50%;translate:0 -50%;font:inherit;font-size:.85rem;font-weight:600;padding:.15rem .55rem;border-radius:6px;border:1px solid var(--card-border);background:var(--section-bg);}
+.fq-chips{display:flex;flex-wrap:wrap;justify-content:center;gap:.5rem;margin-top:1.4rem;}
+.fq-chip{display:inline-flex;align-items:center;gap:.45rem;padding:.55rem 1rem;border-radius:999px;border:1.5px solid var(--card-border);background:var(--card-bg);color:var(--logo-text);font:inherit;font-size:.92rem;font-weight:600;cursor:pointer;transition:background .2s ease,border-color .2s ease,color .2s ease;}
+.fq-chip span{font-size:.78rem;font-weight:600;padding:.05rem .45rem;border-radius:999px;background:var(--section-bg);}
+.fq-chip:hover{border-color:var(--brand-blue);}
+.fq-chip.is-on{background:var(--brand-blue);border-color:var(--brand-blue);color:#fff;}
+.fq-chip.is-on span{background:rgba(255,255,255,.2);}
+.fq-chip:focus-visible{outline:2px solid var(--brand-blue);outline-offset:2px;}
+
+/* ================= 2. LIST ================= */
+.fq-list-wrap{padding:clamp(2.5rem,5vw,4rem) 0 clamp(4rem,7vw,6rem);}
+.fq-count{max-width:980px;margin:0 auto 1rem;font-size:.95rem;font-weight:600;}
+.fq-list{max-width:980px;margin-inline:auto;display:grid;gap:.6rem;}
+.fq-item{border-radius:16px;background:var(--card-bg);border:1px solid var(--card-border);transition:box-shadow .25s ease,border-color .25s ease;}
+.fq-item[hidden]{display:none;}
+.fq-item[open]{box-shadow:0 18px 40px rgba(15,23,42,.08);border-color:transparent;}
+[data-theme="dark"] .fq-item[open]{box-shadow:0 18px 40px rgba(0,0,0,.4);border-color:#24304a;}
+.fq-item summary{display:grid;grid-template-columns:auto 1fr auto auto;align-items:center;gap:1rem;padding:1.15rem 1.3rem;cursor:pointer;list-style:none;}
+.fq-item summary::-webkit-details-marker{display:none;}
+.fq-item summary:focus-visible{outline:2px solid var(--brand-blue);outline-offset:2px;border-radius:16px;}
+.fq-n{font-size:.85rem;font-weight:600;font-variant-numeric:tabular-nums;color:var(--brand-blue);}
+[data-theme="dark"] .fq-n{color:#9db8f5;}
+.fq-q{font-size:clamp(1rem,1.3vw,1.12rem);font-weight:500;line-height:1.4;}
+.fq-tag{font-size:.75rem;font-weight:600;padding:.25rem .6rem;border-radius:999px;background:var(--section-bg);white-space:nowrap;}
+.fq-plus{position:relative;width:28px;height:28px;border-radius:50%;background:var(--section-bg);flex-shrink:0;transition:background .25s ease,transform .3s ease;}
+.fq-plus::before,.fq-plus::after{content:"";position:absolute;left:50%;top:50%;width:11px;height:2px;border-radius:2px;background:var(--logo-text);translate:-50% -50%;transition:transform .3s ease,background .25s ease;}
+.fq-plus::after{transform:rotate(90deg);}
+.fq-item[open] .fq-plus{background:var(--brand-blue);transform:rotate(180deg);}
+.fq-item[open] .fq-plus::before,.fq-item[open] .fq-plus::after{background:#fff;}
+.fq-item[open] .fq-plus::after{transform:rotate(0deg);}
+.fq-a{padding:0 1.3rem 1.3rem calc(1.3rem + 2.2rem);animation:fqIn .35s ease;}
+.fq-a p{font-size:1rem;line-height:1.7;max-width:72ch;}
+.fq-more{display:inline-block;margin-left:.35rem;font-weight:600;color:inherit;text-decoration:underline;text-underline-offset:3px;}
+.fq-q mark{background:rgba(27,77,196,.16);color:inherit;border-radius:3px;padding:0 .1em;}
+@keyframes fqIn{from{opacity:0;transform:translateY(-4px);}to{opacity:1;transform:none;}}
+.fq-empty{max-width:980px;margin-inline:auto;padding:2rem;border-radius:16px;background:var(--section-bg);text-align:center;}
+.fq-empty[hidden]{display:none;}
+.fq-empty-title{font-size:1.25rem;font-weight:500;}
+.fq-empty p{margin-top:.4rem;}
+@media (max-width:640px){
+  .fq-item summary{grid-template-columns:auto 1fr auto;gap:.75rem;padding:1rem;}
+  .fq-tag{display:none;}
+  .fq-a{padding:0 1rem 1.1rem 1rem;}
+  .fq-search kbd{display:none;}
+  .fq-search input{padding-right:1.4rem;}
+}
+
+/* ================= 3. CLOSE ================= */
+.fq-close{padding:clamp(4rem,7vw,6rem) 0;background:#0b1d44;color:#fff;}
+[data-theme="dark"] .fq-close{background:#070f24;}
+.fq-close-inner{text-align:center;display:flex;flex-direction:column;align-items:center;gap:1rem;}
+.fq-close-heading{font-size:clamp(1.7rem,3vw,2.5rem);font-weight:500;letter-spacing:-.02em;}
+.fq-close-inner p{font-size:1.03rem;line-height:1.6;max-width:52ch;}
+.fq-btn{margin-top:.5rem;display:inline-block;text-decoration:none;font-weight:600;padding:.9rem 1.6rem;border-radius:10px;background:#fff;color:var(--brand-blue);transition:background .2s ease;}
+.fq-btn:hover{background:#e8eefc;color:var(--brand-blue);}
+
+@media (prefers-reduced-motion:reduce){ .fq-a{animation:none;} .fq-plus,.fq-plus::before,.fq-plus::after{transition:none;} }
+@media (max-width:640px){
+  .fq-chips{flex-wrap:nowrap;justify-content:flex-start;overflow-x:auto;margin-inline:calc(-1 * clamp(1rem,4vw,3rem));padding:0 clamp(1rem,4vw,3rem) .4rem;scrollbar-width:none;}
+  .fq-chips::-webkit-scrollbar{display:none;}
+  .fq-chip{flex-shrink:0;}
+}

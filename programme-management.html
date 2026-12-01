@@ -1,0 +1,625 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Programme Management | Myirha Consulting</title>
+  <meta name="description" content="Mentorship and training for the PMI Program Management Professional (PgMP) credential, from experience review and panel review to the exam." />
+  <link rel="stylesheet" href="css/global.css?v=8" />
+  <link rel="stylesheet" href="css/programme-management.css?v=5" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <!-- LOGO: light-mode and dark-mode versions, swapped by the theme toggle -->
+      <a href="index.html" class="brand" aria-label="Myirha Consulting home">
+        <img src="images/logo.png"       alt="Myirha Consulting" class="brand-logo brand-logo--light" />
+        <img src="images/logo-white.png" alt="" aria-hidden="true" class="brand-logo brand-logo--dark" />
+      </a>
+
+      <!-- NAV (desktop) -->
+      <nav class="nav" id="nav" aria-label="Primary">
+        <ul class="nav-list">
+
+          <li class="nav-item has-dropdown is-current">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              Consulting
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="project-management.html" class="nav-sub" role="menuitem">Project Management</a>
+                <a href="programme-management.html" class="nav-sub" role="menuitem" aria-current="page">Programme Management</a>
+                <a href="portfolio-management.html" class="nav-sub" role="menuitem">Portfolio Management</a>
+                <a href="built-environment.html" class="nav-sub" role="menuitem">Built Environment &amp; Civil</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              Mentorship
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="sacpcmp-registration.html" class="nav-sub" role="menuitem">SACPCMP Registration (Pr.CPM, Pr.CM)</a>
+                <a href="candidate-programmes.html" class="nav-sub" role="menuitem">Candidate Programmes (Candidate CPM / CM)</a>
+                <a href="mentor-registration.html" class="nav-sub" role="menuitem">Mentor Registration (Pr.CMentor, CMentor)</a>
+                <a href="experience-logbook.html" class="nav-sub" role="menuitem">Experience &amp; Logbook Support</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              Certification Training
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="pmp-preparation.html" class="nav-sub" role="menuitem">PMP Preparation</a>
+                <a href="capm-preparation.html" class="nav-sub" role="menuitem">CAPM Preparation</a>
+                <a href="agile-risk.html" class="nav-sub" role="menuitem">Agile &amp; Risk (PMI-ACP, PMI-RMP)</a>
+                <a href="pgmp-pfmp-preparation.html" class="nav-sub" role="menuitem">Programme &amp; Portfolio (PgMP, PfMP)</a>
+                <a href="programmes.html" class="nav-sub" role="menuitem">All PMI Pathways</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item"><a href="candidate-portal.html" class="nav-link">Candidate Portal</a></li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              The Practice
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="who-we-are.html" class="nav-sub" role="menuitem">Who We Are</a>
+                <a href="our-approach.html" class="nav-sub" role="menuitem">Our Approach</a>
+                <a href="track-record.html" class="nav-sub" role="menuitem">Track Record</a>
+                <a href="contact.html" class="nav-sub" role="menuitem">Contact</a>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </nav>
+
+      <!-- RIGHT ICONS -->
+      <div class="header-actions">
+        <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="icon-btn profile-btn" aria-label="Sign in" title="Sign in">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+
+        <button type="button" class="icon-btn cart" id="cartBtn" aria-label="Cart, 0 items" title="Cart" aria-haspopup="dialog" aria-expanded="false" aria-controls="cartPanel">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MOBILE OFF-CANVAS DRAWER -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close></div>
+    <aside class="drawer-panel" aria-label="Menu">
+      <div class="drawer-head">
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu" data-close>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <ul class="drawer-list">
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>Consulting</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="project-management.html">Project Management</a>
+              <a href="programme-management.html">Programme Management</a>
+              <a href="portfolio-management.html">Portfolio Management</a>
+              <a href="built-environment.html">Built Environment &amp; Civil</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>Mentorship</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="sacpcmp-registration.html">SACPCMP Registration (Pr.CPM, Pr.CM)</a>
+              <a href="candidate-programmes.html">Candidate Programmes (Candidate CPM / CM)</a>
+              <a href="mentor-registration.html">Mentor Registration (Pr.CMentor, CMentor)</a>
+              <a href="experience-logbook.html">Experience &amp; Logbook Support</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>Certification Training</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="pmp-preparation.html">PMP Preparation</a>
+              <a href="capm-preparation.html">CAPM Preparation</a>
+              <a href="agile-risk.html">Agile &amp; Risk (PMI-ACP, PMI-RMP)</a>
+              <a href="pgmp-pfmp-preparation.html">Programme &amp; Portfolio (PgMP, PfMP)</a>
+              <a href="programmes.html">All PMI Pathways</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="drawer-item"><a href="candidate-portal.html" class="drawer-link">Candidate Portal</a></li>
+
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>The Practice</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="who-we-are.html">Who We Are</a>
+              <a href="our-approach.html">Our Approach</a>
+              <a href="track-record.html">Track Record</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="drawer-cta">Sign in / Enrol</a>
+    </aside>
+  </div>
+
+  <main class="pg-main">
+
+    <!-- ================= 1. PAGE HEADER ================= -->
+    <section class="pm-hero" aria-labelledby="pm-title">
+      <div class="pm-container pm-hero-grid">
+        <div class="pm-hero-text">
+          <h1 class="pm-hero-title" id="pm-title">Programme Management</h1>
+          <p class="pm-hero-lead">For leaders who manage related projects as one programme, and the PgMP® credential that recognises that experience. Mentorship from application and panel review through to the exam.</p>
+          <div class="pm-hero-actions">
+            <a href="pgmp-pfmp-preparation.html#pgmp" class="pm-btn pm-btn--primary">See PgMP® preparation</a>
+          </div>
+          <dl class="pg-facts">
+            <div><dt>Credential</dt><dd>Program Management Professional (PgMP®)</dd></div>
+            <div><dt>Awarded by</dt><dd>Project Management Institute</dd></div>
+            <div><dt>Exam</dt><dd>170 questions · 4 hours</dd></div>
+          </dl>
+        </div>
+        <figure class="pm-hero-media">
+          <div class="img-slot img-slot--4x3 pg-img pg-img--hero"><img src="images/programme-leadership-session.jpg" alt="A red figure leading a semicircle of wooden figures, representing programme leadership" /></div>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= 2. TRACK RECORD ================= -->
+    <!-- CONFIRM WITH MYIRHA: figures from Myirha's own LinkedIn posts (2026). -->
+    <section class="pm-proof" aria-label="Track record">
+      <div class="pm-container">
+        <ul class="pm-proof-list">
+          <li class="pm-proof-item"><span class="pm-proof-num"><span data-count="16">16</span>+</span><span class="pm-proof-label">PgMP® professionals supported</span></li>
+          <li class="pm-proof-item"><span class="pm-proof-num"><span data-count="6">6</span></span><span class="pm-proof-label">PgMP® professionals within Transnet</span></li>
+          <li class="pm-proof-item"><span class="pm-proof-num pm-proof-num--text">PMI ATP</span><span class="pm-proof-label">Authorized Training Partner</span></li>
+          <li class="pm-proof-item"><span class="pm-proof-num"><span data-count="4">4</span></span><span class="pm-proof-label">Countries: South Africa, eSwatini, Zimbabwe, Lesotho</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 3. WHO IT'S FOR ================= -->
+    <section class="pm-audience pm-section" id="audience" aria-labelledby="pm-audience-heading">
+      <div class="pm-container">
+        <div class="pm-head pm-head--split">
+          <h2 class="pm-heading" id="pm-audience-heading">Who it's for</h2>
+          <div class="pm-switch" role="tablist" aria-label="Choose audience">
+            <button type="button" class="pm-switch-btn is-active" role="tab" id="tab-ind" aria-controls="panel-ind" aria-selected="true">Individuals</button>
+            <button type="button" class="pm-switch-btn" role="tab" id="tab-org" aria-controls="panel-org" aria-selected="false" tabindex="-1">Organisations</button>
+          </div>
+        </div>
+
+        <div class="pm-audience-panel is-active" id="panel-ind" role="tabpanel" aria-labelledby="tab-ind">
+          <div class="pm-audience-text">
+            <h3 class="pm-audience-title">For senior practitioners who already lead more than one project at a time.</h3>
+            <p class="pm-audience-lead">Programme managers, PMO leads and senior project managers coordinating related projects toward shared benefits. Your experience is checked against PMI's requirements, you are supported through your experience summaries and panel review, and prepared for the exam.</p>
+          </div>
+          <figure class="pm-audience-media">
+            <div class="img-slot img-slot--4x5 pg-img pg-img--person"><img src="images/programme-senior-practitioner.jpg" alt="A senior practitioner in a dark suit, arms folded" /></div>
+          </figure>
+        </div>
+
+        <div class="pm-audience-panel" id="panel-org" role="tabpanel" aria-labelledby="tab-org" hidden>
+          <div class="pm-audience-text">
+            <h3 class="pm-audience-title">For organisations growing their programme leadership.</h3>
+            <p class="pm-audience-lead">Senior staff responsible for major capital or change programmes, prepared as a group and supported through to certification. Myirha's work with Transnet professionals alone has produced six PgMP® holders.</p>
+          </div>
+          <figure class="pm-audience-media">
+            <div class="img-slot img-slot--4x5 pg-img pg-img--org"><img src="images/programme-organisation-cohort.jpg" alt="A team of professionals working together around a table with laptops and reports" /></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 4. PATHWAY FINDER ================= -->
+    <section class="pm-pathways pm-section" id="pathways" aria-labelledby="pm-pathways-heading">
+      <div class="pm-container">
+        <div class="pm-head">
+          <h2 class="pm-heading" id="pm-pathways-heading">Is PgMP® your next step?</h2>
+          <p class="pm-lead">Choose the statement closest to the work you do today.</p>
+        </div>
+
+        <div class="pm-finder">
+          <div class="pm-finder-options" role="tablist" aria-label="The work you do today" aria-orientation="vertical">
+            <button type="button" class="pm-option is-active" role="tab" id="opt-pgmp" aria-controls="path-pgmp" aria-selected="true" data-pathway="pgmp">
+              <span class="pm-option-num">01</span>
+              <span class="pm-option-text">I manage several related projects as one programme</span>
+              <span class="pm-option-cred">PgMP®</span>
+            </button>
+            <button type="button" class="pm-option" role="tab" id="opt-pmp" aria-controls="path-pmp" aria-selected="false" tabindex="-1" data-pathway="pmp">
+              <span class="pm-option-num">02</span>
+              <span class="pm-option-text">I lead individual projects</span>
+              <span class="pm-option-cred">PMP® first</span>
+            </button>
+            <button type="button" class="pm-option" role="tab" id="opt-pfmp" aria-controls="path-pfmp" aria-selected="false" tabindex="-1" data-pathway="pfmp">
+              <span class="pm-option-num">03</span>
+              <span class="pm-option-text">I prioritise and govern work across the organisation</span>
+              <span class="pm-option-cred">PfMP®</span>
+            </button>
+            <button type="button" class="pm-option" role="tab" id="opt-unsure" aria-controls="path-unsure" aria-selected="false" tabindex="-1" data-pathway="unsure">
+              <span class="pm-option-num">04</span>
+              <span class="pm-option-text">I'm not sure my experience counts</span>
+              <span class="pm-option-cred">Readiness assessment</span>
+            </button>
+          </div>
+
+          <div class="pm-finder-panels">
+
+            <article class="pm-path is-active" data-mark="PgMP®" id="path-pgmp" role="tabpanel" aria-labelledby="opt-pgmp">
+              <header class="pm-path-head">
+                <span class="pm-path-body">Awarded by PMI</span>
+                <h3 class="pm-path-title">Program Management Professional (PgMP®)</h3>
+                <p class="pm-path-sum">Recognises experience in managing multiple, related projects in a coordinated way, aligned to strategic objectives.</p>
+              </header>
+              <div class="pm-path-cols">
+                <div>
+                  <h4 class="pm-path-sub">To apply, within the past 15 years</h4>
+                  <ul class="pm-path-list">
+                    <li>Secondary diploma: 48 months of project experience (or PMP®) and 84 months of programme experience</li>
+                    <li>Bachelor's degree: 48 months of project experience (or PMP®) and 48 months of programme experience</li>
+                    <li>Bachelor's degree from a GAC-accredited programme: 36 months of each</li>
+                    <li>Experience summaries reviewed by a panel of PgMP® holders before the exam</li>
+                  </ul>
+                </div>
+                <div>
+                  <h4 class="pm-path-sub">How Myirha prepares you</h4>
+                  <ul class="pm-path-list">
+                    <li>Review of your project and programme months before you apply</li>
+                    <li>Support writing your experience summaries for panel review</li>
+                    <li>Virtual training across all five exam domains</li>
+                    <li>Practice under exam conditions</li>
+                  </ul>
+                </div>
+              </div>
+              <div class="pm-path-actions">
+                <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="pm-btn pm-btn--primary">Check my readiness</a>
+                <a href="pgmp-pfmp-preparation.html#pgmp" class="pm-text-link">See PgMP® preparation</a>
+              </div>
+            </article>
+
+            <article class="pm-path" data-mark="PMP®" id="path-pmp" role="tabpanel" aria-labelledby="opt-pmp" hidden>
+              <header class="pm-path-head">
+                <span class="pm-path-body">Recommended first step</span>
+                <h3 class="pm-path-title">Start with the PMP®</h3>
+                <p class="pm-path-sum">If your experience is in leading single projects, PMP® is the credential that fits now. It also counts toward PgMP® later, in place of the project experience requirement.</p>
+              </header>
+              <div class="pm-path-actions">
+                <a href="project-management.html#pathways" class="pm-btn pm-btn--primary">Go to Project Management</a>
+              </div>
+            </article>
+
+            <article class="pm-path" data-mark="PfMP®" id="path-pfmp" role="tabpanel" aria-labelledby="opt-pfmp" hidden>
+              <header class="pm-path-head">
+                <span class="pm-path-body">Awarded by PMI</span>
+                <h3 class="pm-path-title">Portfolio Management Professional (PfMP®)</h3>
+                <p class="pm-path-sum">For senior leaders who select, prioritise and govern projects and programmes against organisational strategy. It sits one level above PgMP®.</p>
+              </header>
+              <div class="pm-path-actions">
+                <a href="portfolio-management.html" class="pm-btn pm-btn--primary">Go to Portfolio Management</a>
+              </div>
+            </article>
+
+            <article class="pm-path" data-mark="Ready?" id="path-unsure" role="tabpanel" aria-labelledby="opt-unsure" hidden>
+              <header class="pm-path-head">
+                <span class="pm-path-body">Start here</span>
+                <h3 class="pm-path-title">Check your experience first</h3>
+                <p class="pm-path-sum">PgMP® counts project and programme experience separately, over the past 15 years. Many senior professionals qualify without realising it; others need a little more programme time. A readiness assessment maps your months against PMI's requirements before you commit.</p>
+              </header>
+              <div class="pm-path-actions">
+                <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="pm-btn pm-btn--primary">Start a readiness assessment</a>
+              </div>
+            </article>
+
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. WHAT THE PgMP EXAM COVERS ================= -->
+    <section class="pm-learn pm-section" id="learn" aria-labelledby="pm-learn-heading">
+      <div class="pm-container">
+        <div class="pm-head">
+          <h2 class="pm-heading" id="pm-learn-heading">What the PgMP® exam covers</h2>
+          <p class="pm-lead">Five domains. Programme life cycle management carries almost half of the exam.</p>
+        </div>
+
+        <div class="pm-domains pg-domains" id="pmDomains">
+          <div class="pm-domain-bar" aria-hidden="true">
+            <span class="pm-domain-seg pm-domain-seg--1" style="--w:15%"><b>15%</b></span>
+            <span class="pm-domain-seg pm-domain-seg--2" style="--w:44%"><b>44%</b></span>
+            <span class="pm-domain-seg pm-domain-seg--3" style="--w:11%"><b>11%</b></span>
+            <span class="pm-domain-seg pm-domain-seg--4" style="--w:16%"><b>16%</b></span>
+            <span class="pm-domain-seg pm-domain-seg--5" style="--w:14%"><b>14%</b></span>
+          </div>
+          <ul class="pm-domain-list">
+            <li class="pm-domain pm-domain--1"><h3 class="pm-domain-title">Strategic Program Alignment <span>15% of the exam</span></h3><p>Linking the programme to organisational strategy and objectives.</p></li>
+            <li class="pm-domain pm-domain--2"><h3 class="pm-domain-title">Program Life Cycle Management <span>44% of the exam</span></h3><p>Defining, delivering and closing the programme and its component projects.</p></li>
+            <li class="pm-domain pm-domain--3"><h3 class="pm-domain-title">Business Alignment <span>11% of the exam</span></h3><p>Keeping the programme's benefits tied to business outcomes.</p></li>
+            <li class="pm-domain pm-domain--4"><h3 class="pm-domain-title">Stakeholder Engagement <span>16% of the exam</span></h3><p>Identifying, engaging and communicating with stakeholders across the programme.</p></li>
+            <li class="pm-domain pm-domain--5"><h3 class="pm-domain-title">Governance <span>14% of the exam</span></h3><p>Decision-making structures, oversight and control.</p></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 6. HOW IT WORKS ================= -->
+    <section class="pm-prepare pm-section" id="prepare" aria-labelledby="pm-prepare-heading">
+      <div class="pm-container">
+        <div class="pm-head">
+          <h2 class="pm-heading" id="pm-prepare-heading">How the PgMP® journey works</h2>
+          <p class="pm-lead">PgMP® has a step most credentials don't: a panel review of your experience before you can sit the exam.</p>
+        </div>
+
+        <ol class="pm-steps">
+          <li class="pm-step"><span class="pm-step-num">01</span><h3 class="pm-step-title">Experience review</h3><p>Your project and programme months are mapped against the PMI requirement set that matches your education.</p></li>
+          <li class="pm-step"><span class="pm-step-num">02</span><h3 class="pm-step-title">Application and summaries</h3><p>Experience summaries in programme strategy, governance and leadership, written with your mentor.</p></li>
+          <li class="pm-step"><span class="pm-step-num">03</span><h3 class="pm-step-title">Panel review</h3><p>A panel of PgMP® holders assesses your summaries. Once you pass, you can book the exam.</p></li>
+          <li class="pm-step"><span class="pm-step-num">04</span><h3 class="pm-step-title">Training and exam</h3><p>Virtual training across the five domains and practice under exam conditions, then the exam.</p></li>
+        </ol>
+
+        <div class="pm-formats">
+          <article class="pm-format">
+            <h3 class="pm-format-title">Virtual training</h3>
+            <p class="pm-format-time">PgMP® Virtual Training Program</p>
+            <p class="pm-format-text">Instructor-led sessions covering all five exam domains, taken from wherever you work.</p>
+            <a href="pgmp-pfmp-preparation.html#pgmp" class="pm-text-link">View programme</a>
+          </article>
+          <article class="pm-format">
+            <h3 class="pm-format-title">Panel review support</h3>
+            <p class="pm-format-time">One-to-one with a mentor</p>
+            <p class="pm-format-text">Guidance on structuring and writing experience summaries that reflect programme-level work.</p>
+            <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="pm-text-link">Get started</a>
+          </article>
+          <figure class="pm-format-media">
+            <div class="img-slot img-slot--wide pg-img"><img src="images/programme-training-session.jpg" alt="A small group working through a problem at a whiteboard" /></div>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. CONTINUE THE P3 PATH ================= -->
+    <section class="pm-next pm-section" aria-labelledby="pm-next-heading">
+      <div class="pm-container">
+        <div class="pm-head">
+          <h2 class="pm-heading" id="pm-next-heading">Continue the P3 path</h2>
+        </div>
+        <div class="pm-next-grid">
+          <a href="project-management.html" class="pm-next-card pm-next-card--b">
+            <span class="pm-next-cred">CAPM® · PMP®</span>
+            <span class="pm-next-title">Project Management</span>
+            <span class="pm-next-text">The foundation: credentials for those who lead single projects.</span>
+          </a>
+          <a href="portfolio-management.html" class="pm-next-card pm-next-card--a">
+            <span class="pm-next-cred">PfMP®</span>
+            <span class="pm-next-title">Portfolio Management</span>
+            <span class="pm-next-text">For those who prioritise and govern a portfolio against strategy.</span>
+          </a>
+          <a href="built-environment.html" class="pm-next-card pm-next-card--c">
+            <span class="pm-next-cred">PrCPM · PrCM</span>
+            <span class="pm-next-title">Built Environment &amp; Civil</span>
+            <span class="pm-next-text">SACPCMP registration for construction project and construction managers.</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 8. CLOSING ================= -->
+    <section class="pm-cta" aria-labelledby="pm-cta-heading">
+      <div class="pm-container pm-cta-inner">
+        <div>
+          <h2 class="pm-cta-heading" id="pm-cta-heading">Questions about your programme experience?</h2>
+          <p class="pm-cta-text">Tell us where you are now. We will tell you honestly whether PgMP® fits, or what to do first.</p>
+        </div>
+        <a href="contact.html" class="pm-btn pm-btn--light">Talk to us</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+
+      <!-- TOP ROW: logo + newsletter -->
+      <div class="footer-top">
+        <a href="index.html" class="footer-brand" aria-label="Myirha Consulting home">
+          <img src="images/logo.png"       alt="Myirha Consulting" class="footer-logo footer-logo--light" />
+          <img src="images/logo-white.png" alt=""                   aria-hidden="true" class="footer-logo footer-logo--dark" />
+        </a>
+
+        <form class="footer-news" id="footerNews" novalidate>
+          <label for="footerEmail" class="visually-hidden">Email address</label>
+          <input id="footerEmail" type="email" class="footer-news-input" placeholder="Enter your email to get the latest news…" autocomplete="email" />
+          <button type="submit" class="footer-news-btn">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- OUR OFFICES -->
+      <section class="footer-offices" aria-label="Our offices">
+        <h3 class="footer-offices-heading">Our offices</h3>
+        <div class="footer-offices-grid">
+
+          <div class="footer-office">
+            <h4 class="footer-office-name">Richards Bay &mdash; Head Office</h4>
+            <address class="footer-office-details">
+              Unit 6A, 14 Lira Link, Montego Park, Richards Bay, 3900<br />
+              Tel: <a href="tel:+27357601948">+27 35 760 1948</a><br />
+              <a href="mailto:info@myirhaconsulting.co.za">info@myirhaconsulting.co.za</a>
+            </address>
+          </div>
+
+          <div class="footer-office">
+            <h4 class="footer-office-name">Cape Town Office</h4>
+            <address class="footer-office-details">
+              1 Bloulelie Crescent, Plattekloof Office Park, Block D, 2nd Floor, Plattekloof, Cape Town, 7500<br />
+              Tel: <a href="tel:+27212052913">+27 21 205 2913</a><br />
+              <a href="mailto:chumani@myirhaconsulting.co.za">chumani@myirhaconsulting.co.za</a>
+            </address>
+          </div>
+
+        </div>
+      </section>
+
+      <hr class="footer-divider" />
+
+      <!-- LINK COLUMNS -->
+      <div class="footer-cols">
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">The Practice</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="who-we-are.html">Who We Are</a></li>
+              <li><a href="our-approach.html">Our Approach</a></li>
+              <li><a href="track-record.html">Track Record</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="footer-col-ctas">
+              <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="footer-btn">Start your mentorship</a>
+              <a href="contact.html" class="footer-btn">Contact us</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">Consulting</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="project-management.html">Project Management</a></li>
+              <li><a href="programme-management.html">Programme Management</a></li>
+              <li><a href="portfolio-management.html">Portfolio Management</a></li>
+              <li><a href="built-environment.html">Built Environment &amp; Civil</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">Mentorship &amp; Training</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="sacpcmp-registration.html">SACPCMP Registration</a></li>
+              <li><a href="candidate-programmes.html">Candidate Programmes</a></li>
+              <li><a href="pmp-preparation.html">PMP Preparation</a></li>
+              <li><a href="capm-preparation.html">CAPM Preparation</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">More</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="who-we-are.html#nozakhele">Nozakhele Mentoring &amp; Coaching</a></li>
+              <li><a href="candidate-portal.html">Candidate Portal</a></li>
+              <li><a href="programmes.html">Programmes</a></li>
+              <li><a href="faqs.html">FAQs</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FOLLOW US: links to be confirmed. Replace each href="#" with the real profile URL. -->
+      <div class="footer-social">
+        <span class="footer-social-label">Follow Us</span>
+        <ul class="footer-social-list" aria-label="Social links">
+          <li><a href="#" class="footer-social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v8M8 7v.01M12 18v-5a2 2 0 0 1 4 0v5M12 13v5"/></svg>
+          </a></li>
+          <li><a href="#" class="footer-social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a></li>
+          <li><a href="#" class="footer-social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5h.5"/><path d="M14 3c0 2.76 2.24 5 5 5"/></svg>
+          </a></li>
+          <li><a href="#" class="footer-social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8.6a3 3 0 0 0-2.1-2.1C18 6 12 6 12 6s-6 0-7.9.5A3 3 0 0 0 2 8.6 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.4a3 3 0 0 0 2.1 2.1C6 18 12 18 12 18s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.4 31 31 0 0 0-.4-3.4z"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+          </a></li>
+        </ul>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- BOTTOM BAR -->
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>Myirha Consulting &copy; 2026. All rights reserved.</span>
+          <span class="footer-powered">Technology partner: EXRA Business</span>
+        </div>
+        <ul class="footer-legal" aria-label="Legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">POPIA</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/global.js?v=7"></script>
+  <script src="js/programme-management.js"></script>
+</body>
+</html>

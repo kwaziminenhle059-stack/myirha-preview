@@ -1,0 +1,556 @@
+<!DOCTYPE html>
+<html lang="en" data-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="robots" content="noindex, nofollow" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mentor Registration | Myirha Consulting</title>
+  <meta name="description" content="Support for senior construction professionals registering with SACPCMP as a Construction Mentor (CMentor) or Professional Construction Mentor (Pr.CMentor)." />
+  <link rel="stylesheet" href="css/global.css?v=8" />
+  <link rel="stylesheet" href="css/mentor-registration.css?v=2" />
+</head>
+<body>
+  <header class="site-header" id="siteHeader">
+    <div class="header-inner">
+
+      <!-- LOGO: light-mode and dark-mode versions, swapped by the theme toggle -->
+      <a href="index.html" class="brand" aria-label="Myirha Consulting home">
+        <img src="images/logo.png"       alt="Myirha Consulting" class="brand-logo brand-logo--light" />
+        <img src="images/logo-white.png" alt="" aria-hidden="true" class="brand-logo brand-logo--dark" />
+      </a>
+
+      <!-- NAV (desktop) -->
+      <nav class="nav" id="nav" aria-label="Primary">
+        <ul class="nav-list">
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              Consulting
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="project-management.html" class="nav-sub" role="menuitem">Project Management</a>
+                <a href="programme-management.html" class="nav-sub" role="menuitem">Programme Management</a>
+                <a href="portfolio-management.html" class="nav-sub" role="menuitem">Portfolio Management</a>
+                <a href="built-environment.html" class="nav-sub" role="menuitem">Built Environment &amp; Civil</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown is-current">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              Mentorship
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="sacpcmp-registration.html" class="nav-sub" role="menuitem">SACPCMP Registration (Pr.CPM, Pr.CM)</a>
+                <a href="candidate-programmes.html" class="nav-sub" role="menuitem">Candidate Programmes (Candidate CPM / CM)</a>
+                <a href="mentor-registration.html" class="nav-sub" role="menuitem" aria-current="page">Mentor Registration (Pr.CMentor, CMentor)</a>
+                <a href="experience-logbook.html" class="nav-sub" role="menuitem">Experience &amp; Logbook Support</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              Certification Training
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="pmp-preparation.html" class="nav-sub" role="menuitem">PMP Preparation</a>
+                <a href="capm-preparation.html" class="nav-sub" role="menuitem">CAPM Preparation</a>
+                <a href="agile-risk.html" class="nav-sub" role="menuitem">Agile &amp; Risk (PMI-ACP, PMI-RMP)</a>
+                <a href="pgmp-pfmp-preparation.html" class="nav-sub" role="menuitem">Programme &amp; Portfolio (PgMP, PfMP)</a>
+                <a href="programmes.html" class="nav-sub" role="menuitem">All PMI Pathways</a>
+              </div>
+            </div>
+          </li>
+
+          <li class="nav-item"><a href="candidate-portal.html" class="nav-link">Candidate Portal</a></li>
+
+          <li class="nav-item has-dropdown">
+            <button type="button" class="nav-link nav-toggle" aria-haspopup="true" aria-expanded="false">
+              The Practice
+              <svg class="nav-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+            </button>
+            <div class="nav-panel" role="menu">
+              <div class="nav-panel-inner">
+                <a href="who-we-are.html" class="nav-sub" role="menuitem">Who We Are</a>
+                <a href="our-approach.html" class="nav-sub" role="menuitem">Our Approach</a>
+                <a href="track-record.html" class="nav-sub" role="menuitem">Track Record</a>
+                <a href="contact.html" class="nav-sub" role="menuitem">Contact</a>
+              </div>
+            </div>
+          </li>
+
+        </ul>
+      </nav>
+
+      <!-- RIGHT ICONS -->
+      <div class="header-actions">
+        <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="icon-btn profile-btn" aria-label="Sign in" title="Sign in">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+        </a>
+
+        <button type="button" class="icon-btn cart" id="cartBtn" aria-label="Cart, 0 items" title="Cart" aria-haspopup="dialog" aria-expanded="false" aria-controls="cartPanel">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count">0</span>
+        </button>
+
+        <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Open menu" aria-controls="drawer" aria-expanded="false">
+          <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M3 12h18M3 6h18M3 18h18"/></svg>
+        </button>
+      </div>
+
+    </div>
+  </header>
+
+  <!-- MOBILE OFF-CANVAS DRAWER -->
+  <div class="drawer" id="drawer" aria-hidden="true">
+    <div class="drawer-backdrop" data-close></div>
+    <aside class="drawer-panel" aria-label="Menu">
+      <div class="drawer-head">
+        <button type="button" class="drawer-close" id="drawerClose" aria-label="Close menu" data-close>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg>
+        </button>
+      </div>
+
+      <ul class="drawer-list">
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>Consulting</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="project-management.html">Project Management</a>
+              <a href="programme-management.html">Programme Management</a>
+              <a href="portfolio-management.html">Portfolio Management</a>
+              <a href="built-environment.html">Built Environment &amp; Civil</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>Mentorship</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="sacpcmp-registration.html">SACPCMP Registration (Pr.CPM, Pr.CM)</a>
+              <a href="candidate-programmes.html">Candidate Programmes (Candidate CPM / CM)</a>
+              <a href="mentor-registration.html">Mentor Registration (Pr.CMentor, CMentor)</a>
+              <a href="experience-logbook.html">Experience &amp; Logbook Support</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>Certification Training</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="pmp-preparation.html">PMP Preparation</a>
+              <a href="capm-preparation.html">CAPM Preparation</a>
+              <a href="agile-risk.html">Agile &amp; Risk (PMI-ACP, PMI-RMP)</a>
+              <a href="pgmp-pfmp-preparation.html">Programme &amp; Portfolio (PgMP, PfMP)</a>
+              <a href="programmes.html">All PMI Pathways</a>
+            </div>
+          </div>
+        </li>
+
+        <li class="drawer-item"><a href="candidate-portal.html" class="drawer-link">Candidate Portal</a></li>
+
+        <li class="drawer-item">
+          <button type="button" class="drawer-toggle" aria-expanded="false">
+            <span>The Practice</span>
+            <svg class="drawer-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="drawer-sub">
+            <div class="drawer-sub-inner">
+              <a href="who-we-are.html">Who We Are</a>
+              <a href="our-approach.html">Our Approach</a>
+              <a href="track-record.html">Track Record</a>
+              <a href="contact.html">Contact</a>
+            </div>
+          </div>
+        </li>
+      </ul>
+
+      <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="drawer-cta">Sign in / Enrol</a>
+    </aside>
+  </div>
+
+  <main class="mr-page">
+
+    <!-- ================= 1. HEADER + CIDB GRADE BARS ================= -->
+    <section class="mr-hero" aria-labelledby="mr-title">
+      <div class="mr-container mr-hero-grid">
+        <div>
+          <h1 class="mr-title" id="mr-title">Ten years at the top of construction. Now register to mentor the contractors coming up.</h1>
+          <p class="mr-hero-lead">Support for senior construction professionals registering with SACPCMP as a Construction Mentor (CMentor) or a Professional Construction Mentor (Pr.CMentor), the designations for mentoring contractors on the CIDB register.</p>
+          <div class="mr-hero-actions">
+            <a href="#apply" class="mr-btn mr-btn--primary">Start my mentor application</a>
+          </div>
+        </div>
+        <figure class="mr-grades" aria-label="CMentors mentor contractors in CIDB grades 1 to 5. Pr.CMentors mentor contractors in all CIDB grades.">
+          <div class="mr-grades-panel">
+            <span class="mr-grades-tag mr-grades-tag--all">Pr.CMentor: all grades</span>
+            <div class="mr-grades-low" aria-hidden="true"><span class="mr-grades-tag">CMentor: grades 1–5</span></div>
+            <div class="mr-bars" aria-hidden="true">
+              <span style="--h:18%;--i:0"><i>1</i></span><span style="--h:26%;--i:1"><i>2</i></span><span style="--h:34%;--i:2"><i>3</i></span><span style="--h:42%;--i:3"><i>4</i></span><span style="--h:50%;--i:4"><i>5</i></span><span style="--h:60%;--i:5"><i>6</i></span><span style="--h:70%;--i:6"><i>7</i></span><span style="--h:82%;--i:7"><i>8</i></span><span style="--h:94%;--i:8"><i>9</i></span>
+            </div>
+          </div>
+          <figcaption class="mr-grades-cap">CIDB contractor grades</figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <!-- ================= 2. COMPARE TOGGLE ================= -->
+    <section class="mr-compare" id="compare" aria-labelledby="mr-compare-heading">
+      <div class="mr-container">
+        <h2 class="mr-heading mr-heading--center" id="mr-compare-heading">Two designations, one standard of experience</h2>
+        <p class="mr-lead mr-lead--center">Switch between them to see what changes.</p>
+        <div class="mr-switch" role="group" aria-label="Choose a designation">
+          <span class="mr-switch-thumb" aria-hidden="true"></span>
+          <button type="button" class="mr-switch-btn is-on" data-d="c" aria-pressed="true">CMentor</button>
+          <button type="button" class="mr-switch-btn" data-d="p" aria-pressed="false">Pr.CMentor</button>
+        </div>
+        <div class="mr-sheet" id="mrSheet" data-d="c" aria-live="polite">
+          <div class="mr-sheet-head">
+            <span class="mr-sheet-abbr" data-c="CMentor" data-p="Pr.CMentor">CMentor</span>
+            <span class="mr-sheet-name" data-c="Construction Mentor" data-p="Professional Construction Mentor">Construction Mentor</span>
+          </div>
+          <dl class="mr-rows">
+            <div class="mr-row is-diff"><dt>Who you mentor</dt><dd data-c="Contractors registered with the CIDB in grades 1 to 5" data-p="Contractors in all CIDB grades">Contractors registered with the CIDB in grades 1 to 5</dd></div>
+            <div class="mr-row is-diff"><dt>Qualification</dt><dd data-c="Matric, plus a recognised built environment technical qualification at NQF level 6, or the University of Pretoria's Construction Mentorship Course" data-p="Registration under a Built Environment Professions Act, or equivalent expertise. The designation builds on CMentor">Matric, plus a recognised built environment technical qualification at NQF level 6, or the University of Pretoria's Construction Mentorship Course</dd></div>
+            <div class="mr-row"><dt>Experience</dt><dd>At least ten years in the construction industry at senior management level <span class="mr-same">Same for both</span></dd></div>
+            <div class="mr-row"><dt>Assessment</dt><dd>A psychometric examination and an interview with SACPCMP <span class="mr-same">Same for both</span></dd></div>
+            <div class="mr-row"><dt>Renewal</dt><dd>Every five years, with at least 52 CPD points over the period <span class="mr-same">Same for both</span></dd></div>
+          </dl>
+          <p class="mr-sheet-note">Both designations can also be awarded through recognition of prior learning. SACPCMP makes the final decision.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 3. DISCIPLINES (text fill) ================= -->
+    <section class="mr-disc" aria-labelledby="mr-disc-heading">
+      <div class="mr-container mr-disc-grid">
+        <div class="mr-disc-intro">
+          <h2 class="mr-heading" id="mr-disc-heading">You mentor in the discipline you register for</h2>
+          <p class="mr-lead">SACPCMP registers Construction Mentors by field, based on their experience, knowledge and capabilities. A mentor may only mentor contractors in that discipline, so choose the one your career has been built in.</p>
+        </div>
+        <ul class="mr-words" id="mrWords">
+          <li><span class="mr-word">General Building</span></li>
+          <li><span class="mr-word">Civil Engineering</span></li>
+          <li><span class="mr-word">Electrical Engineering</span></li>
+          <li><span class="mr-word">Mechanical Engineering</span></li>
+          <li><span class="mr-word">A CIDB specialist category</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- ================= 4. FIVE AREAS (radar self-check) ================= -->
+    <section class="mr-areas" id="areas" aria-labelledby="mr-areas-heading">
+      <div class="mr-container mr-areas-grid">
+        <div class="mr-radar-wrap">
+          <svg class="mr-radar" id="mrRadar" viewBox="-65 0 470 340" role="img" aria-label="Your readiness across the five assessment areas">
+            <g class="mr-radar-grid"></g>
+            <polygon class="mr-radar-shape" points=""></polygon>
+            <g class="mr-radar-dots"></g>
+          </svg>
+          <p class="mr-radar-summary" id="mrSummary" aria-live="polite">Rate yourself in each area to see your shape.</p>
+        </div>
+        <div>
+          <h2 class="mr-heading" id="mr-areas-heading">Five areas SACPCMP assesses you on</h2>
+          <p class="mr-lead">Applicants are assessed as competent in each of these. Rate yourself honestly. Your preparation with Myirha starts where your shape dips.</p>
+          <ol class="mr-rate" id="mrRate">
+            <li data-k="0"><span class="mr-rate-name">Skills transfer and contractor assessment</span><span class="mr-rate-opts"><button type="button" data-v="1" aria-pressed="true">New to me</button><button type="button" data-v="2" aria-pressed="false">Some</button><button type="button" data-v="3" aria-pressed="false">Strong</button></span></li>
+            <li data-k="1"><span class="mr-rate-name">Contract administration</span><span class="mr-rate-opts"><button type="button" data-v="1" aria-pressed="true">New to me</button><button type="button" data-v="2" aria-pressed="false">Some</button><button type="button" data-v="3" aria-pressed="false">Strong</button></span></li>
+            <li data-k="2"><span class="mr-rate-name">Technical competence</span><span class="mr-rate-opts"><button type="button" data-v="1" aria-pressed="true">New to me</button><button type="button" data-v="2" aria-pressed="false">Some</button><button type="button" data-v="3" aria-pressed="false">Strong</button></span></li>
+            <li data-k="3"><span class="mr-rate-name">Commercial aspects</span><span class="mr-rate-opts"><button type="button" data-v="1" aria-pressed="true">New to me</button><button type="button" data-v="2" aria-pressed="false">Some</button><button type="button" data-v="3" aria-pressed="false">Strong</button></span></li>
+            <li data-k="4"><span class="mr-rate-name">Project management</span><span class="mr-rate-opts"><button type="button" data-v="1" aria-pressed="true">New to me</button><button type="button" data-v="2" aria-pressed="false">Some</button><button type="button" data-v="3" aria-pressed="false">Strong</button></span></li>
+          </ol>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 5. STAIRCASE STEPS ================= -->
+    <section class="mr-stairs" aria-labelledby="mr-stairs-heading">
+      <div class="mr-container">
+        <h2 class="mr-heading" id="mr-stairs-heading">Four steps to the register</h2>
+        <p class="mr-lead">The route SACPCMP sets for every mentor applicant, and where Myirha works with you on each step.</p>
+        <ol class="mr-steps">
+          <li class="mr-step" style="--n:0"><span class="mr-step-n">1</span><h3 class="mr-step-title">Application</h3><p>The prescribed form and fee, a certified copy of your ID, your certified professional registration certificate and your CV.</p><p class="mr-step-help">We help shape your CV around the five assessment areas.</p></li>
+          <li class="mr-step" style="--n:1"><span class="mr-step-n">2</span><h3 class="mr-step-title">Assessment</h3><p>You demonstrate your competence through testing and sit the psychometric examination.</p><p class="mr-step-help">We prepare you for what each part of the assessment looks for.</p></li>
+          <li class="mr-step" style="--n:2"><span class="mr-step-n">3</span><h3 class="mr-step-title">Interview</h3><p>You meet SACPCMP's Mentor Registration Committee. Graduates of recognised mentorship programmes are interviewed too.</p><p class="mr-step-help">Mock interviews with a registered professional.</p></li>
+          <li class="mr-step" style="--n:3"><span class="mr-step-n">4</span><h3 class="mr-step-title">Admission</h3><p>Once the Registrar is satisfied and fees are paid, you are entered on the register and can use your designation.</p><p class="mr-step-help">Your registration, ready to work.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= 6. WHO APPOINTS (word roll) ================= -->
+    <section class="mr-roll" aria-labelledby="mr-roll-heading">
+      <div class="mr-container mr-roll-grid">
+        <div>
+          <h2 class="mr-roll-heading" id="mr-roll-heading">
+            <span class="mr-slot" data-roll="a"><span class="is-on">A contractor</span><span>A financier</span><span>An employer</span></span>
+            <span class="mr-roll-mid">appoints a mentor</span>
+            <span class="mr-slot mr-slot--wide" data-roll="b"><span class="is-on">to develop its own skills.</span><span>to lower the risk on a project.</span><span>to grow the contractor and protect the project.</span></span>
+          </h2>
+          <p class="mr-roll-text">Registered mentors work with contractors from appointment to close-out: assessing their skills, then building them across cost, time, quality, health and safety, procurement, financial control and documentation.</p>
+        </div>
+        <div class="mr-keep">
+          <h3 class="mr-keep-title">Keeping your registration</h3>
+          <div class="mr-keep-item"><b>Every year</b><span>A declaration of the mentorship services you provided.</span></div>
+          <div class="mr-keep-item"><b>Every five years</b><span>Renewal, with at least 52 CPD points earned over the period.</span></div>
+          <div class="mr-keep-item"><b>Always</b><span>The SACPCMP Code of Conduct. Two consecutive CPD failures lead to deregistration.</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= 7. APPLICATION + LIVE CARD ================= -->
+    <section class="mr-apply" id="apply" aria-labelledby="mr-apply-heading">
+      <div class="mr-container mr-apply-grid">
+        <div class="mr-apply-main">
+          <h2 class="mr-heading" id="mr-apply-heading">Start your mentor application</h2>
+          <p class="mr-lead">Tell us about your experience. A Myirha mentor will check your eligibility and plan your preparation with you.</p>
+
+          <form class="mr-form" id="mrForm" novalidate>
+            <input type="text" name="_honey" class="mr-honey" tabindex="-1" autocomplete="off" aria-hidden="true" />
+            <fieldset class="mr-choose">
+              <legend>Designation you're applying for</legend>
+              <label class="mr-choice"><input type="radio" name="designation" value="CMentor" checked /><span>CMentor<small>CIDB grades 1–5</small></span></label>
+              <label class="mr-choice"><input type="radio" name="designation" value="Pr.CMentor" /><span>Pr.CMentor<small>All CIDB grades</small></span></label>
+              <label class="mr-choice"><input type="radio" name="designation" value="Not sure" /><span>Not sure yet<small>We'll advise</small></span></label>
+            </fieldset>
+            <div class="mr-fields">
+              <label class="mr-field mr-field--full"><span>Full name</span><input type="text" name="name" id="mrName" autocomplete="name" required /></label>
+              <label class="mr-field"><span>Email</span><input type="email" name="email" autocomplete="email" required /></label>
+              <label class="mr-field"><span>Phone</span><input type="tel" name="phone" autocomplete="tel" /></label>
+              <label class="mr-field"><span>Discipline</span>
+                <select name="discipline" id="mrDisc" required>
+                  <option value="">Choose one</option>
+                  <option>General Building</option><option>Civil Engineering</option><option>Electrical Engineering</option><option>Mechanical Engineering</option><option>CIDB specialist category</option>
+                </select>
+              </label>
+              <label class="mr-field"><span>Years at senior management level</span><input type="number" name="years" id="mrYears" min="0" max="60" inputmode="numeric" required /></label>
+              <label class="mr-field mr-field--full"><span>Current professional registration</span>
+                <select name="registration" id="mrReg">
+                  <option value="">Choose one</option>
+                  <option>Pr.CPM</option><option>Pr.CM</option><option>Pr.Eng / Pr.Tech</option><option>Other built environment registration</option><option>None yet</option>
+                </select>
+              </label>
+              <label class="mr-field mr-field--full"><span>Anything we should know? (optional)</span><textarea name="message" rows="3"></textarea></label>
+            </div>
+            <label class="mr-consent"><input type="checkbox" name="consent" value="Yes" required /><span>I agree that Myirha Consulting may use these details to contact me about my application, in line with POPIA.</span></label>
+            <p class="mr-error" id="mrError" role="alert" hidden></p>
+            <button type="submit" class="mr-submit">Send my details</button>
+          </form>
+          <div class="mr-done" id="mrDone" hidden tabindex="-1">
+            <h3 class="mr-done-title">Thank you. Your details are with us.</h3>
+            <p>A Myirha mentor will be in touch to talk through your eligibility and next steps.</p>
+          </div>
+        </div>
+
+        <aside class="mr-card-wrap" aria-hidden="true">
+          <div class="mr-card" id="mrCard">
+            <span class="mr-card-top">Construction Mentor application</span>
+            <span class="mr-card-name" id="mrCardName">Your name</span>
+            <span class="mr-card-chip" id="mrCardDes">CMentor</span>
+            <div class="mr-card-meta">
+              <div><small>Discipline</small><b id="mrCardDisc">Not chosen</b></div>
+              <div><small>Senior management</small><b id="mrCardYears">– years</b></div>
+              <div><small>Registered as</small><b id="mrCardReg">Not given</b></div>
+            </div>
+            <span class="mr-card-foot">Prepared with Myirha Consulting</span>
+            <span class="mr-card-stamp">Received</span>
+          </div>
+          <p class="mr-card-hint" id="mrHint">SACPCMP asks for at least ten years at senior management level.</p>
+        </aside>
+      </div>
+    </section>
+
+    <!-- ================= 8. CLOSING STRIP ================= -->
+    <section class="mr-close mr-close--photo" aria-labelledby="mr-close-heading">
+      <div class="mr-container mr-close-grid">
+        <div class="mr-close-photo photo-zoom"><img src="images/mentor-helping-up.jpg" alt="Silhouettes on a cliff edge reaching down to pull the next climber up" /></div>
+        <div class="mr-close-copy">
+          <h2 class="mr-close-heading" id="mr-close-heading">Looking for a mentor for your own candidacy?</h2>
+          <p class="mr-close-text">Candidates work toward professional registration with a registered mentor beside them, one year at a time.</p>
+          <a href="candidate-programmes.html" class="mr-btn mr-btn--outline">See Candidate Programmes</a>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+
+  <!-- ================= FOOTER ================= -->
+  <footer class="footer" role="contentinfo">
+    <div class="footer-container">
+
+      <!-- TOP ROW: logo + newsletter -->
+      <div class="footer-top">
+        <a href="index.html" class="footer-brand" aria-label="Myirha Consulting home">
+          <img src="images/logo.png"       alt="Myirha Consulting" class="footer-logo footer-logo--light" />
+          <img src="images/logo-white.png" alt=""                   aria-hidden="true" class="footer-logo footer-logo--dark" />
+        </a>
+
+        <form class="footer-news" id="footerNews" novalidate>
+          <label for="footerEmail" class="visually-hidden">Email address</label>
+          <input id="footerEmail" type="email" class="footer-news-input" placeholder="Enter your email to get the latest news…" autocomplete="email" />
+          <button type="submit" class="footer-news-btn">Subscribe</button>
+        </form>
+      </div>
+
+      <!-- OUR OFFICES -->
+      <section class="footer-offices" aria-label="Our offices">
+        <h3 class="footer-offices-heading">Our offices</h3>
+        <div class="footer-offices-grid">
+
+          <div class="footer-office">
+            <h4 class="footer-office-name">Richards Bay &mdash; Head Office</h4>
+            <address class="footer-office-details">
+              Unit 6A, 14 Lira Link, Montego Park, Richards Bay, 3900<br />
+              Tel: <a href="tel:+27357601948">+27 35 760 1948</a><br />
+              <a href="mailto:info@myirhaconsulting.co.za">info@myirhaconsulting.co.za</a>
+            </address>
+          </div>
+
+          <div class="footer-office">
+            <h4 class="footer-office-name">Cape Town Office</h4>
+            <address class="footer-office-details">
+              1 Bloulelie Crescent, Plattekloof Office Park, Block D, 2nd Floor, Plattekloof, Cape Town, 7500<br />
+              Tel: <a href="tel:+27212052913">+27 21 205 2913</a><br />
+              <a href="mailto:chumani@myirhaconsulting.co.za">chumani@myirhaconsulting.co.za</a>
+            </address>
+          </div>
+
+        </div>
+      </section>
+
+      <hr class="footer-divider" />
+
+      <!-- LINK COLUMNS -->
+      <div class="footer-cols">
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">The Practice</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="who-we-are.html">Who We Are</a></li>
+              <li><a href="our-approach.html">Our Approach</a></li>
+              <li><a href="track-record.html">Track Record</a></li>
+              <li><a href="contact.html">Contact</a></li>
+            </ul>
+            <div class="footer-col-ctas">
+              <a href="https://business.exra.co.za/sign-in/" target="_blank" rel="noopener" class="footer-btn">Start your mentorship</a>
+              <a href="contact.html" class="footer-btn">Contact us</a>
+            </div>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">Consulting</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="project-management.html">Project Management</a></li>
+              <li><a href="programme-management.html">Programme Management</a></li>
+              <li><a href="portfolio-management.html">Portfolio Management</a></li>
+              <li><a href="built-environment.html">Built Environment &amp; Civil</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">Mentorship &amp; Training</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="sacpcmp-registration.html">SACPCMP Registration</a></li>
+              <li><a href="candidate-programmes.html">Candidate Programmes</a></li>
+              <li><a href="pmp-preparation.html">PMP Preparation</a></li>
+              <li><a href="capm-preparation.html">CAPM Preparation</a></li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="footer-col">
+          <button type="button" class="footer-col-toggle" aria-expanded="false">
+            <h3 class="footer-col-heading">More</h3>
+            <svg class="footer-col-caret" viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9l6 6 6-6"/></svg>
+          </button>
+          <div class="footer-col-panel">
+            <ul class="footer-col-list">
+              <li><a href="who-we-are.html#nozakhele">Nozakhele Mentoring &amp; Coaching</a></li>
+              <li><a href="candidate-portal.html">Candidate Portal</a></li>
+              <li><a href="programmes.html">Programmes</a></li>
+              <li><a href="faqs.html">FAQs</a></li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <!-- FOLLOW US: links to be confirmed. Replace each href="#" with the real profile URL. -->
+      <div class="footer-social">
+        <span class="footer-social-label">Follow Us</span>
+        <ul class="footer-social-list" aria-label="Social links">
+          <li><a href="#" class="footer-social-link" aria-label="LinkedIn">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="2"/><path d="M8 10v8M8 7v.01M12 18v-5a2 2 0 0 1 4 0v5M12 13v5"/></svg>
+          </a></li>
+          <li><a href="#" class="footer-social-link" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+          </a></li>
+          <li><a href="#" class="footer-social-link" aria-label="TikTok">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3v11.5a3.5 3.5 0 1 1-3.5-3.5h.5"/><path d="M14 3c0 2.76 2.24 5 5 5"/></svg>
+          </a></li>
+          <li><a href="#" class="footer-social-link" aria-label="YouTube">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 8.6a3 3 0 0 0-2.1-2.1C18 6 12 6 12 6s-6 0-7.9.5A3 3 0 0 0 2 8.6 31 31 0 0 0 1.6 12 31 31 0 0 0 2 15.4a3 3 0 0 0 2.1 2.1C6 18 12 18 12 18s6 0 7.9-.5a3 3 0 0 0 2.1-2.1 31 31 0 0 0 .4-3.4 31 31 0 0 0-.4-3.4z"/><path d="M10 9.5v5l4.5-2.5z"/></svg>
+          </a></li>
+        </ul>
+      </div>
+
+      <hr class="footer-divider" />
+
+      <!-- BOTTOM BAR -->
+      <div class="footer-bottom">
+        <div class="footer-copy">
+          <span>Myirha Consulting &copy; 2026. All rights reserved.</span>
+          <span class="footer-powered">Technology partner: EXRA Business</span>
+        </div>
+        <ul class="footer-legal" aria-label="Legal">
+          <li><a href="#">Privacy Policy</a></li>
+          <li><a href="#">Terms and Conditions</a></li>
+          <li><a href="#">POPIA</a></li>
+          <li><a href="#">Cookie Policy</a></li>
+        </ul>
+      </div>
+
+    </div>
+  </footer>
+
+  <!-- Back to top -->
+  <button type="button" class="back-to-top" id="backToTop" aria-label="Back to top">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 19V5M6 11l6-6 6 6"/></svg>
+  </button>
+
+  <script src="js/global.js?v=7"></script>
+  <script src="js/mentor-registration.js"></script>
+</body>
+</html>

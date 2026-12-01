@@ -1,0 +1,132 @@
+/* ============================================================
+   PROGRAMME MANAGEMENT page (programme-management.html).
+   Shares the pathway-page layout from project-management.css,
+   then adds what is specific to this page.
+============================================================ */
+@import url("project-management.css");
+
+/* ---- normal-weight headings (house rule from here on) ---- */
+.pm-hero-title{font-weight:500;letter-spacing:-.02em;}
+.pm-heading,
+.pm-audience-title,
+.pm-path-title,
+.pm-cta-heading{font-weight:500;}
+
+/* ---- hero: key facts instead of chips ---- */
+.pg-facts{
+  margin:2.25rem 0 0;padding-top:1.5rem;border-top:1px solid var(--card-border);
+  display:grid;grid-template-columns:repeat(3,minmax(0,auto));gap:1rem 2.25rem;justify-content:start;
+}
+.pg-facts dt{font-size:.82rem;color:var(--muted);margin-bottom:.3rem;}
+.pg-facts dd{margin:0;font-size:.95rem;font-weight:600;line-height:1.35;max-width:22ch;}
+@media (max-width:560px){
+  .pg-facts{grid-template-columns:1fr 1fr;}
+  .pg-facts div:first-child{grid-column:1 / -1;}
+}
+
+/* ---- short panels (PMP / PfMP / unsure) have no columns ---- */
+.pm-path:not(:has(.pm-path-cols)) .pm-path-head{padding-bottom:0;}
+.pm-path:not(:has(.pm-path-cols)) .pm-path-actions{padding-top:1.75rem;}
+
+/* ---- five exam domains ---- */
+.pg-domains .pm-domain-seg{padding-left:.75rem;font-size:1.05rem;}
+.pm-domain-seg--4{background:#24547b;}
+.pm-domain-seg--5{background:#5a6b94;}
+.pm-domains.is-visible .pm-domain-seg--4{transition-delay:.45s;}
+.pm-domains.is-visible .pm-domain-seg--5{transition-delay:.6s;}
+.pg-domains .pm-domain-list{grid-template-columns:repeat(5,minmax(0,1fr));gap:1.5rem;}
+.pg-domains .pm-domain{padding:0;}
+.pm-domain--4 .pm-domain-title{border-color:#24547b;}
+.pm-domain--5 .pm-domain-title{border-color:#5a6b94;}
+@media (max-width:1100px){
+  .pg-domains .pm-domain-list{grid-template-columns:repeat(3,minmax(0,1fr));}
+}
+@media (max-width:760px){
+  .pg-domains .pm-domain-list{grid-template-columns:1fr;gap:1.25rem;}
+  .pg-domains .pm-domain-seg{padding-left:.4rem;font-size:.85rem;}
+}
+
+/* lighter sub-headings too */
+.pm-next-title,
+.pm-step-title,
+.pm-format-title,
+.pm-domain-title,
+.pm-path-sub{font-weight:600;}
+
+/* ---- real photos in the existing image boxes (layout unchanged) ---- */
+.pg-img{padding:0;border:0;background:none;display:block;overflow:hidden;}
+.pg-img > img{display:block;width:100%;height:100%;object-fit:cover;}
+/* hero photo is busy and soft: no zoom, and a dark layer to quieten it */
+.pg-img--hero{position:relative;background:#0b1220;}
+.pg-img--hero > img{object-position:50% 55%;}
+.pg-img--hero::after{content:"";position:absolute;inset:0;pointer-events:none;background:linear-gradient(to top,rgba(0,0,0,.45),rgba(0,0,0,.2) 60%),rgba(0,0,0,.22);}
+.pg-img--org > img{object-position:45% 50%;}
+.pg-img--person > img{object-position:50% 18%;}
+/* ============================================================
+   OWN LOOK FOR PROGRAMME MANAGEMENT
+   This page shares its layout with project-management.css, so the
+   two used to look the same. Everything below is scoped to
+   .pg-main (this page only) and gives it a quieter, lighter
+   identity. The hero box layout is deliberately left as it is.
+============================================================ */
+
+/* stats: light band, large blue numbers (Project Management keeps its navy band) */
+.pg-main .pm-proof{background:var(--header-bg);color:var(--logo-text);border-block:1px solid var(--header-border);}
+.pg-main .pm-proof-item{border-left-color:var(--card-border);}
+.pg-main .pm-proof-num{color:var(--brand-blue);font-weight:500;}
+[data-theme="dark"] .pg-main .pm-proof-num{color:#8fb0ff;}
+
+/* who it's for: underlined tabs, photo on the left */
+.pg-main .pm-switch{background:none;border:0;border-bottom:1px solid var(--card-border);border-radius:0;padding:0;gap:1.75rem;}
+.pg-main .pm-switch-btn{border-radius:0;padding:.7rem 0;margin-bottom:-1px;border-bottom:2px solid transparent;background:none;}
+.pg-main .pm-switch-btn.is-active{background:none;color:var(--brand-blue);border-bottom-color:var(--brand-blue);}
+[data-theme="dark"] .pg-main .pm-switch-btn.is-active{color:#8fb0ff;border-bottom-color:#8fb0ff;}
+.pg-main .pm-audience-panel{grid-template-columns:minmax(0,1fr) minmax(0,1.25fr);}
+.pg-main .pm-audience-media{order:-1;justify-self:start;}
+.pg-main .pm-audience-title{font-weight:500;}
+
+/* is PgMP your next step: light section, the four choices as cards across the top */
+.pg-main .pm-pathways{background:var(--section-bg);color:var(--logo-text);border-block:1px solid var(--header-border);}
+.pg-main .pm-pathways::before{display:none;}
+.pg-main .pm-pathways .pm-heading{color:var(--logo-text);}
+.pg-main .pm-pathways .pm-lead{color:var(--muted);}
+.pg-main .pm-finder{grid-template-columns:1fr;gap:1.25rem;}
+.pg-main .pm-finder-options{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:.75rem;}
+.pg-main .pm-option{background:var(--card-bg);color:var(--logo-text);border:1px solid var(--card-border);align-content:start;min-height:100%;}
+.pg-main .pm-option:hover{background:var(--card-bg);border-color:var(--brand-blue);}
+.pg-main .pm-option-num,.pg-main .pm-option-cred{color:var(--brand-blue);}
+[data-theme="dark"] .pg-main .pm-option-num,[data-theme="dark"] .pg-main .pm-option-cred{color:#8fb0ff;}
+.pg-main .pm-option.is-active{background:var(--brand-blue);border-color:var(--brand-blue);color:#fff;}
+.pg-main .pm-option.is-active .pm-option-num,.pg-main .pm-option.is-active .pm-option-cred{color:rgba(255,255,255,.8);}
+.pg-main .pm-option:focus-visible{outline:2px solid var(--brand-blue);}
+.pg-main .pm-path{box-shadow:none;border:1px solid var(--card-border);}
+.pg-main .pm-path::after{display:none;}
+@media (max-width:900px){ .pg-main .pm-finder-options{grid-template-columns:repeat(2,minmax(0,1fr));} }
+@media (max-width:520px){ .pg-main .pm-finder-options{grid-template-columns:1fr;} }
+
+/* how the journey works: a vertical numbered timeline instead of four columns */
+.pg-main .pm-steps{grid-template-columns:1fr;gap:0;max-width:860px;position:relative;}
+.pg-main .pm-step{display:grid;grid-template-columns:4.5rem minmax(0,1fr);column-gap:1.5rem;padding:0 0 2rem;border-top:0;}
+.pg-main .pm-step::before{top:2.9rem;bottom:0;left:1.45rem;width:2px !important;height:auto;background:var(--card-border);transition:none;}
+.pg-main .pm-step:last-child::before{display:none;}
+.pg-main .pm-step-num{grid-row:span 2;width:3rem;height:3rem;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:600;font-size:.95rem;color:#fff;background:var(--brand-blue);position:relative;z-index:1;}
+.pg-main .pm-step-title{margin-top:.55rem;font-weight:600;}
+.pg-main .pm-step p{max-width:60ch;}
+
+/* continue the P3 path: clean outlined rows instead of coloured cards */
+.pg-main .pm-next{background:var(--header-bg);}
+.pg-main .pm-next-grid{grid-template-columns:1fr;gap:0;border-top:1px solid var(--card-border);}
+.pg-main .pm-next-card{display:grid;grid-template-columns:11rem minmax(0,1fr) minmax(0,1.2fr);align-items:center;gap:1.5rem;min-height:0;padding:1.5rem .25rem;border-radius:0;background:none !important;color:var(--logo-text);border-bottom:1px solid var(--card-border);}
+.pg-main .pm-next-card:hover{transform:none;box-shadow:none;background:var(--section-bg) !important;}
+.pg-main .pm-next-cred{margin:0;padding:0;background:none;color:var(--brand-blue);font-weight:600;}
+[data-theme="dark"] .pg-main .pm-next-cred{color:#8fb0ff;}
+.pg-main .pm-next-title{margin:0;font-weight:500;}
+.pg-main .pm-next-text{margin:0;max-width:none;}
+@media (max-width:760px){ .pg-main .pm-next-card{grid-template-columns:1fr;gap:.35rem;} }
+
+/* closing band: deep navy, centred */
+.pg-main .pm-cta{background:#0b1d44;text-align:center;}
+[data-theme="dark"] .pg-main .pm-cta{background:#070f24;}
+.pg-main .pm-cta-inner{flex-direction:column;justify-content:center;gap:1.5rem;}
+.pg-main .pm-cta-heading{font-weight:500;}
+.pg-main .pm-cta-text{margin-inline:auto;}
